@@ -31,7 +31,10 @@ const Home = () => {
   //   arrows: false,
   // };
   return (
-    <Layout title="IIT Academy">
+    <Layout
+      title="IIT Academy"
+      keywords="IIT Academy, IIT Academy Narhan, IIT Academy Samastipur, IIT Academy Bihar"
+    >
       <section className="home-container">
         {/* <div className="w-full mx-auto px-1">
           <Slider {...settings}>
